@@ -41,4 +41,4 @@ I'm building practical projects, exploring new technologies, and sharing what I 
 
 ---
 
-📫 **Connect with me on X:** [Add your X profile link here]
+📫 **Connect with me on X:** https://x.com/Palak2869
